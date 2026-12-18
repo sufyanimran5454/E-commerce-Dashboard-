@@ -1,4 +1,3 @@
-# E-commerce-Dashboard-
 # 🛒 E-Commerce Dashboard
 
 A responsive and user-friendly E-Commerce Dashboard built using **React.js and Vite**. This project provides an admin dashboard to manage vendors, products, orders, and view business statistics.
